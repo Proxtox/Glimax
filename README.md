@@ -1,0 +1,2 @@
+# Glimax
+SOULBOUND
